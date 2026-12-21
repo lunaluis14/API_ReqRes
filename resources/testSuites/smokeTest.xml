@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Automation Regression Suite">
+    <listeners>
+        <listener class-name="utils.retryListener"/>
+    </listeners>
+    <test name="API TestCases">
+<!--        <groups>-->
+<!--            <run>-->
+<!--                <exclude name="brokenTests"/>-->
+<!--                <include name="checkinTests"/>-->
+<!--            </run>-->
+<!--        </groups>-->
+        <classes>
+<!--            <class name="userManagement.getUsers" />-->
+            <class name="userManagement.postUsers" />
+        </classes>
+    </test>
+</suite>
