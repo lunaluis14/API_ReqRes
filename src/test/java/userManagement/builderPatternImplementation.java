@@ -41,7 +41,7 @@ public class builderPatternImplementation
                 .statusCode(200);
     }
 
-    @Test
+    @Test(description = "test")
     public void testRestAssuredBuilderPattern() {
 
         requestSpec = requestBuilder("https://jsonplaceholder.typicode.com", "application/json", "1");
